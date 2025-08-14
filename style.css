@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #1e1e2f;
+  color: #eee;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  background: #2c2c3e;
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 25px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+  color: #ff6b6b;
+}
+
+#passwordDisplay {
+  background: #121223;
+  border: none;
+  width: 100%;
+  padding: 15px 20px;
+  font-size: 1.4rem;
+  border-radius: 10px;
+  color: #fff;
+  box-shadow: inset 0 0 10px #ff6b6baa;
+  user-select: all;
+  cursor: pointer;
+  margin-bottom: 25px;
+  transition: background 0.3s;
+}
+
+#passwordDisplay:hover {
+  background: #ff6b6b;
+  color: #fff;
+}
+
+label {
+  display: block;
+  text-align: left;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #ccc;
+}
+
+input[type="range"] {
+  width: 100%;
+  margin-bottom: 20px;
+  height: 8px;
+  border-radius: 5px;
+  background: #444455;
+  cursor: pointer;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #ff6b6b;
+  cursor: pointer;
+  box-shadow: 0 0 8px #ff6b6bcc;
+  transition: background 0.3s;
+}
+
+input[type="range"]:focus::-webkit-slider-thumb {
+  background: #ff4b4b;
+}
+
+.options {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.options label {
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+  cursor: pointer;
+  color: #ddd;
+}
+
+.options input[type="checkbox"] {
+  margin-right: 12px;
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: #ff6b6b;
+}
+
+button {
+  background: #ff6b6b;
+  border: none;
+  width: 100%;
+  padding: 15px 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 12px;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 6px 20px #ff6b6bbb;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #ff4b4b;
+}
+
+.footer {
+  margin-top: 25px;
+  font-size: 0.9rem;
+  color: #777;
+}
